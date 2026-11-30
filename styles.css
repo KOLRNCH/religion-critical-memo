@@ -261,53 +261,81 @@ a:hover {
   font-weight: 600;
 }
 
-/* Risk Warning Callout */
-.risk-warning {
+/* Logic Frame Callout */
+.logic-frame {
   margin-top: 20px;
   padding: 20px 22px;
   border-radius: var(--radius);
-  background: var(--accent-soft);
-  border: 1px solid color-mix(in srgb, var(--accent) 26%, transparent);
-  border-left: 4px solid var(--accent);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--text);
 }
 
-.risk-warning-header {
-  margin-bottom: 10px;
+.logic-frame-header {
+  margin-bottom: 8px;
 }
 
-.risk-badge {
+.logic-badge {
   font-family: var(--font-mono);
   font-size: 0.72rem;
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.06em;
+  color: var(--text-muted);
+}
+
+.logic-lead {
+  margin: 0 0 14px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--text);
+}
+
+.logic-pillars {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+}
+
+.logic-pillar {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 0.875rem;
+  color: var(--text-muted);
+}
+
+.logic-pillar strong {
+  color: var(--text);
+  font-size: 0.85rem;
+}
+
+/* Dilemma Box inside Cards */
+.dilemma-box {
+  margin-bottom: 18px;
+  padding: 14px 17px;
+  border-radius: 10px;
+  background: var(--surface-muted);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--accent);
+}
+
+.dilemma-box h4 {
+  margin: 0 0 6px;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
   color: var(--accent);
 }
 
-.risk-lead {
-  margin: 0 0 10px;
-  font-size: 0.96rem;
-  font-weight: 600;
-  color: var(--text);
-}
-
-.risk-list {
-  margin: 0 0 12px;
-  padding-left: 18px;
-  font-size: 0.9rem;
-  color: var(--text);
-}
-
-.risk-list li {
-  margin-bottom: 5px;
-}
-
-.risk-condition {
+.dilemma-box p {
   margin: 0;
-  font-size: 0.88rem;
-  color: var(--text-muted);
-  padding-top: 10px;
-  border-top: 1px solid color-mix(in srgb, var(--accent) 18%, transparent);
+  font-size: 0.9rem;
+  line-height: 1.55;
+  color: var(--text);
 }
 
 /* Controls */
@@ -688,7 +716,8 @@ a:hover {
   .meta-grid,
   .toc-list,
   .factcheck-grid,
-  .method-grid {
+  .method-grid,
+  .logic-pillars {
     grid-template-columns: 1fr;
   }
 
