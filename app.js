@@ -357,11 +357,11 @@ function renderEntries(items) {
         <div class="videos-row">
           <span class="videos-label">Разбор на @Illuminatstudia:</span>
           ${item.videos
-            .map(
-              (v) =>
-                `<a class="video-link" href="${v.url}" target="_blank" rel="noopener noreferrer">▶ ${v.title}</a>`
-            )
-            .join("")}
+          .map(
+            (v) =>
+              `<a class="video-link" href="${v.url}" target="_blank" rel="noopener noreferrer">▶ ${v.title}</a>`
+          )
+          .join("")}
         </div>
       </article>`
     )
