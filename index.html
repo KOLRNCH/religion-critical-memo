@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Систематический разбор противоречий ислама — Памятка для дипломной работы</title>
+  <meta name="description" content="Академическая памятка для дипломной работы: ранжированный от самых фундаментальных к наименее значительным разбор противоречий, ошибок и несостыковок ислама на основе анализа канала @Illuminatstudia с независимым факт-чекингом." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Lora:ital,wght@0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark">§</span>
+        <span class="brand-text">Дипломная памятка</span>
+      </a>
+
+      <div class="topbar-controls">
+        <div class="search-wrap">
+          <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <path d="m21 21-4.35-4.35"></path>
+          </svg>
+          <input id="searchInput" type="search" placeholder="Поиск по тезисам, аятам, хадисам..." aria-label="Поиск по памятке" />
+        </div>
+
+        <button id="themeToggle" class="icon-btn" type="button" title="Переключить тему" aria-label="Переключить светлую или тёмную тему">
+          <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="5"></circle>
+            <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"></path>
+          </svg>
+          <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button id="printBtn" class="btn-outline" type="button" title="Распечатать или сохранить в PDF">
+          Печать / PDF
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <section class="hero">
+      <div class="eyebrow">Аналитический конспект · Ранжировано от № 01 до № 10</div>
+      <h1>Фундаментальные ошибки и несостыковки в исламе</h1>
+      <p class="hero-lead">
+        Структурированная памятка для дипломной работы, составленная на основе корпуса видеоисследований канала
+        <a href="https://www.youtube.com/@Illuminatstudia/videos" target="_blank" rel="noopener noreferrer">@Illuminatstudia</a>
+        и дополненная независимым факт-чекингом по первоисточникам (Коран, <em>Сахих аль-Бухари</em>, палимпсест из Саны, классические тафсиры и академическая историография).
+      </p>
+
+      <div class="meta-grid">
+        <div class="meta-card">
+          <span class="meta-label">Порядок изложения</span>
+          <span class="meta-value">От критических основ к частным деталям</span>
+        </div>
+        <div class="meta-card">
+          <span class="meta-label">Охват канала</span>
+          <span class="meta-value">32 видео · 4 тематических кластера</span>
+        </div>
+        <div class="meta-card">
+          <span class="meta-label">Верификация</span>
+          <span class="meta-value">Академический консенсус + апологетика</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="controls-bar" aria-label="Фильтр по категориям">
+      <div class="filter-pills" id="filterPills">
+        <button class="pill active" data-category="all" type="button">Все (10)</button>
+        <button class="pill" data-category="textual" type="button">Текстология и канон</button>
+        <button class="pill" data-category="law" type="button">Право и этика</button>
+        <button class="pill" data-category="theology" type="button">Теология и наука</button>
+        <button class="pill" data-category="history" type="button">История и язык</button>
+      </div>
+      <div class="results-counter" id="resultsCounter">Показано: 10 из 10</div>
+    </section>
+
+    <section class="toc-section" aria-label="Навигация по иерархии значимости">
+      <div class="toc-header">
+        <h2>Иерархия значимости (сверху вниз)</h2>
+        <span class="toc-hint">Нажмите на пункт для быстрого перехода</span>
+      </div>
+      <ol class="toc-list" id="tocList"></ol>
+    </section>
+
+    <section class="entries-section" id="entriesContainer" aria-label="Подробный разбор"></section>
+
+    <div id="emptyState" class="empty-state hidden">
+      <p>По вашему запросу ничего не найдено. Попробуйте изменить поисковый запрос или сбросить фильтр.</p>
+      <button id="resetFiltersBtn" class="btn-outline" type="button">Сбросить фильтры</button>
+    </div>
+
+    <section class="methodology-footer">
+      <h2>Методология и библиографическая база факт-чекинга</h2>
+      <div class="method-grid">
+        <div class="method-block">
+          <h3>Принцип ранжирования</h3>
+          <p>
+            Позиции выстроены по степени разрушительности для всей доктринальной системы: если рушится неизменность текста (№ 01) или универсальность послания (№ 02), под вопрос ставится весь фундамент. Правовые и этические противоречия (№ 03–06) затрагивают применимость норм в обществе, тогда как космологические, историографические и грамматические детали (№ 08–10) носят более локальный характер.
+          </p>
+        </div>
+        <div class="method-block">
+          <h3>Проверенные первоисточники</h3>
+          <ul>
+            <li><strong>Коран</strong> (стандартное издание 1924 г., чтения Хафс ан Асим и Варш ан Нафи).</li>
+            <li><strong>Сунна:</strong> <em>Сахих аль-Бухари</em> (хадисы № 5133, № 6922), <em>Сахих Муслим</em>.</li>
+            <li><strong>Текстология:</strong> Палимпсест из Саны (DAM 01-27.1; B. Sadeghi &amp; M. Goudarzi, 2012), исследования Ф. Дероша и Н. Синая.</li>
+            <li><strong>Классическая экзегетика:</strong> Тафсиры ат-Табари, Ибн Касира, аз-Замахшари.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Подготовлено как справочная памятка для дипломной работы · Источник корпуса: <a href="https://www.youtube.com/@Illuminatstudia/videos" target="_blank" rel="noopener noreferrer">YouTube @Illuminatstudia</a></span>
+      <span>Публичный архив на GitHub Pages</span>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
