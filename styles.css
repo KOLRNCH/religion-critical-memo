@@ -261,6 +261,55 @@ a:hover {
   font-weight: 600;
 }
 
+/* Risk Warning Callout */
+.risk-warning {
+  margin-top: 20px;
+  padding: 20px 22px;
+  border-radius: var(--radius);
+  background: var(--accent-soft);
+  border: 1px solid color-mix(in srgb, var(--accent) 26%, transparent);
+  border-left: 4px solid var(--accent);
+}
+
+.risk-warning-header {
+  margin-bottom: 10px;
+}
+
+.risk-badge {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--accent);
+}
+
+.risk-lead {
+  margin: 0 0 10px;
+  font-size: 0.96rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.risk-list {
+  margin: 0 0 12px;
+  padding-left: 18px;
+  font-size: 0.9rem;
+  color: var(--text);
+}
+
+.risk-list li {
+  margin-bottom: 5px;
+}
+
+.risk-condition {
+  margin: 0;
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  padding-top: 10px;
+  border-top: 1px solid color-mix(in srgb, var(--accent) 18%, transparent);
+}
+
 /* Controls */
 .controls-bar {
   display: flex;
